@@ -111,9 +111,7 @@
     .sys-body { padding: 20px 22px 24px; }
     .sys h3 { margin: 0 0 6px; font-size: 20px; color: #000; }
     .sys p { margin: 0; color: var(--muted); font-size: 16px; }
-    .sys.wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
-    .sys.wide img { border-bottom: none; border-right: 1px solid var(--border); height: 100%; }
-    .sys.wide .sys-body { align-self: center; padding: 28px 32px; }
+    .sys.solo { grid-column: 1 / -1; justify-self: center; width: calc(50% - 14px); }
     .tag { display: inline-block; font-size: 12px; font-weight: 800; color: var(--ink); background: var(--teal-soft); border-radius: 6px; padding: 2px 8px; margin-bottom: 8px; letter-spacing: .04em; }
 
     /* Features */
@@ -176,9 +174,7 @@
       .lead { font-size: 18px; }
       section { padding: 52px 0; }
       .systems, .features { grid-template-columns: 1fr; }
-      .sys.wide { grid-template-columns: 1fr; }
-      .sys.wide img { border-right: none; border-bottom: 1px solid var(--border); height: auto; }
-      .sys.wide .sys-body { padding: 20px 22px 24px; }
+      .sys.solo { width: auto; justify-self: stretch; }
       .nav-links .hide-sm { display: none; }
       .beta { padding: 36px 20px; border-radius: 18px; }
       .tablet { border-radius: 16px; padding: 8px; }
@@ -267,8 +263,8 @@
             <p>Chinese auriculotherapy, musculoskeletal, internal organ and neuroendocrine points, plus descriptions and treatment formulas.</p>
           </div>
         </article>
-        <article class="sys wide">
-          <img src="img/tung.jpg" alt="Master Tung points marked on the palm of the right hand and the lateral lower leg" loading="lazy">
+        <article class="sys solo">
+          <img src="img/tung.jpg" alt="Master Tung's points in AcuMap: zone search with hand and forearm diagrams" loading="lazy">
           <div class="sys-body">
             <span class="tag">Master Tung</span>
             <h3>Master Tung’s Points</h3>
