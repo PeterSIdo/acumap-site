@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AcuMap – Interactive Scalp &amp; Ear Acupuncture Maps</title>
-  <meta name="description" content="Interactive maps of YNSA, TCM scalp, Zhu's scalp and ear acupuncture for students and practitioners. Tap any point to see its location, function and indications.">
+  <title>AcuMap – Interactive Acupuncture Maps</title>
+  <meta name="description" content="Interactive maps of YNSA, TCM scalp, Zhu's scalp, ear acupuncture and Master Tung's points for students and practitioners. Tap any point to see its location, function and indications.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
   <!-- Preview card shown when the link is shared on Facebook, WhatsApp etc. -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://acumap.net/">
-  <meta property="og:title" content="AcuMap – Scalp & Ear Acupuncture Maps (Beta)">
-  <meta property="og:description" content="Interactive YNSA, TCM, Zhu's scalp and ear acupuncture maps. Free beta – help shape what gets built next.">
+  <meta property="og:title" content="AcuMap – Interactive Acupuncture Maps (Beta)">
+  <meta property="og:description" content="Interactive YNSA, TCM, Zhu's scalp, ear acupuncture and Master Tung point maps. Free beta – help shape what gets built next.">
   <meta property="og:image" content="https://acumap.net/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -111,6 +111,9 @@
     .sys-body { padding: 20px 22px 24px; }
     .sys h3 { margin: 0 0 6px; font-size: 20px; color: #000; }
     .sys p { margin: 0; color: var(--muted); font-size: 16px; }
+    .sys.wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; }
+    .sys.wide img { border-bottom: none; border-right: 1px solid var(--border); height: 100%; }
+    .sys.wide .sys-body { align-self: center; padding: 28px 32px; }
     .tag { display: inline-block; font-size: 12px; font-weight: 800; color: var(--ink); background: var(--teal-soft); border-radius: 6px; padding: 2px 8px; margin-bottom: 8px; letter-spacing: .04em; }
 
     /* Features */
@@ -173,6 +176,9 @@
       .lead { font-size: 18px; }
       section { padding: 52px 0; }
       .systems, .features { grid-template-columns: 1fr; }
+      .sys.wide { grid-template-columns: 1fr; }
+      .sys.wide img { border-right: none; border-bottom: 1px solid var(--border); height: auto; }
+      .sys.wide .sys-body { padding: 20px 22px 24px; }
       .nav-links .hide-sm { display: none; }
       .beta { padding: 36px 20px; border-radius: 18px; }
       .tablet { border-radius: 16px; padding: 8px; }
@@ -200,10 +206,10 @@
     <div class="wrap">
       <div>
         <span class="badge">Now in open beta</span>
-        <h1>Scalp &amp; ear acupuncture,<br><span>mapped and in your pocket</span></h1>
+        <h1>Scalp, ear &amp; Master Tung acupuncture,<br><span>mapped and in your pocket</span></h1>
         <p class="lead">
           AcuMap is an interactive reference for acupuncture students and practitioners.
-          Explore the main scalp and ear systems on clear diagrams, and tap any point or
+          Explore the main scalp and ear systems and Master Tung’s points on clear diagrams, and tap any point or
           area to see its location, function and indications.
         </p>
         <div class="hero-cta">
@@ -225,8 +231,8 @@
 
   <section id="systems">
     <div class="wrap">
-      <h2>Four systems in one place</h2>
-      <p class="section-lead">Scalp and ear points can be reached easily with the patient seated and fully clothed, which makes them ideal for the elderly and anyone who finds lying down difficult.</p>
+      <h2>Five systems in one place</h2>
+      <p class="section-lead">Scalp, ear and most of Master Tung’s points can be reached easily with the patient seated and fully clothed, which makes them ideal for the elderly and anyone who finds lying down difficult.</p>
 
       <div class="systems">
         <article class="sys">
@@ -259,6 +265,14 @@
             <span class="tag">Auriculotherapy</span>
             <h3>Ear Acupuncture</h3>
             <p>Chinese auriculotherapy, musculoskeletal, internal organ and neuroendocrine points, plus descriptions and treatment formulas.</p>
+          </div>
+        </article>
+        <article class="sys wide">
+          <img src="img/tung.jpg" alt="Master Tung points marked on the palm of the right hand and the lateral lower leg" loading="lazy">
+          <div class="sys-body">
+            <span class="tag">Master Tung</span>
+            <h3>Master Tung’s Points</h3>
+            <p>Over 200 points across all ten zones, from the fingers to the head, drawn on hand, arm, leg, foot, ear and head diagrams. Search by condition, explore Dao Ma groups and browse common point combinations shown right on the diagrams.</p>
           </div>
         </article>
       </div>
@@ -299,7 +313,7 @@
         <div class="feat">
           <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/></svg></div>
           <h3>Growing every month</h3>
-          <p>New points, systems and case studies are added regularly – shaped by your feedback. Master Tung’s points are coming soon.</p>
+          <p>New points, systems and case studies are added regularly – shaped by your feedback.</p>
         </div>
       </div>
     </div>
